@@ -1,0 +1,30 @@
+# CounselBot Dependencies (versions verified together on Python 3.14)
+# Install with: pip install -r requirements.txt
+
+# Core RAG
+langchain==1.5.1
+langchain-community==0.4.2
+langchain-qdrant==1.1.0
+langchain-huggingface==1.2.3
+langchain-groq==1.2.1
+
+# Vector DB
+qdrant-client==1.20.0
+
+# Embeddings & Models
+sentence-transformers==6.3.0
+transformers==5.22.1
+fastembed==0.9.1
+
+# Document Processing
+docling==2.150.1
+docling-core==2.107.1
+
+# API
+fastapi==0.162.0
+uvicorn==0.54.0
+python-jose[cryptography]==3.5.0
+httpx==0.28.1
+
+# Utilities
+python-dotenv==1.2.4
